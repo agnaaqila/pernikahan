@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Undangan Pernikahan</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ornamen daun pink transparan -->
+  <div class="bg-ornamen">
+    <img src="/image/bunga2.png" class="left" alt="Ornamen Kiri">
+    <img src="/image/bunga2.png" class="right" alt="Ornamen Kanan">
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-transparent py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">A&Z</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#acara">ACARA</a></li>
+          <li class="nav-item"><a class="nav-link" href="#story">STORY</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">GALLERY</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rsvp">RSVP</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero text-center d-flex align-items-center justify-content-center">
+    <div>
+      <p class="hero-greeting">Kepada Bapak/Ibu/Saudara/i,</p>
+      <h1 class="hero-title">Agna & Zahra</h1>
+      <p class="hero-subtitle">Akan melangsungkan resepsi pernikahan dalam:</p>
+      <div id="countdown" class="countdown d-flex justify-content-center mb-4"></div>
+      <a href="#acara" class="btn btn-pink mt-3">Lihat Undangan</a>
+    </div>
+  </section>
+
+  <!-- Countdown dipindahkan ke hero section -->
+
+  <!-- Acara -->
+  <section id="acara" class="py-5 acara-bg">
+    <div class="container text-center py-5">
+      <h2 class="section-title mb-5">Acara</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-5 mb-3">
+          <div class="acara-card p-4">
+            <h4 class="mb-3">Akad Nikah</h4>
+            <p class="mb-1">Minggu, 20 Oktober 2025</p>
+            <p class="mb-1">Pukul 08.00 WIB</p>
+            <p class="mb-0">Kediaman Mempelai Wanita</p>
+          </div>
+        </div>
+        <div class="col-md-5 mb-3">
+          <div class="acara-card p-4">
+            <h4 class="mb-3">Resepsi</h4>
+            <p class="mb-1">Minggu, 20 Oktober 2025</p>
+            <p class="mb-1">Pukul 11.00 WIB</p>
+            <p class="mb-0">Kediaman Mempelai Wanita</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Cerita Kami</h2>
+      <div class="row align-items-center justify-content-center">
+        <div class="col-md-6 text-center">
+          <img src="image/animasi.png" alt="Cerita Kami" class="img-fluid rounded shadow mb-3" style="max-width:400px;">
+        </div>
+        <div class="col-md-6">
+          <p class="fs-5 text-justify" style="text-align: justify;">Di awalnya hanyalah sapaan sederhana di dunia maya, percakapan singkat yang beranjak menjadi panjang, lalu berubah menjadi rasa nyaman yang tak terduga. Dari layar kecil, tumbuhlah kehangatan besar, hingga aku berani mengungkapkan isi hati. Bagiku, ia bukan sekadar sosok perempuan, melainkan rumah yang menenangkan: yang memaafkan meski aku berulang kali khilaf, yang tetap melihatku sebagai diriku, bukan sekadar latar belakangku. Ia adalah wanita yang berani menggenggam tanganku, bukan hanya untuk hari ini, tetapi untuk menjelajahi dunia dengan segala warnanya, dalam duka dan suka, dalam jatuh dan bangun—sebuah perjalanan yang kutahu tak akan lagi sama tanpanya.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">Galeri Foto</h2>
+      <div class="row g-3">
+        <div class="col-md-4"><img src="image/foto 8.jpg" class="img-fluid rounded shadow" alt="Foto 1"></div>
+        <div class="col-md-4"><img src="image/foto 2.jpg" class="img-fluid rounded shadow" alt="Foto 2"></div>
+        <div class="col-md-4"><img src="image/foto 3.jpg" class="img-fluid rounded shadow" alt="Foto 3"></div>
+        <div class="col-md-4"><img src="image/foto 4.jpg" class="img-fluid rounded shadow" alt="Foto 4"></div>
+        <div class="col-md-4"><img src="image/foto 7.jpg" class="img-fluid rounded shadow" alt="Foto 5"></div>
+        <div class="col-md-4"><img src="image/foto 5.jpg" class="img-fluid rounded shadow" alt="Foto 6"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="section-title">Konfirmasi Kehadiran</h2>
+      <button id="rsvpBtn" class="btn btn-primary mb-3">Konfirmasi Kehadiran</button>
+      <div id="rsvpForm" style="display:none;" class="mb-3">
+        <input type="text" id="namaTamu" class="form-control mb-2" placeholder="Nama Anda">
+        <button id="submitRsvp" class="btn btn-success">Kirim</button>
+      </div>
+      <div id="rsvpResult"></div>
+    </div>
+  </section>
+
+  <!-- Lokasi -->
+  <section id="lokasi" class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">Lokasi Acara</h2>
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126897.78626907029!2d107.4410795!3d-6.3219224999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6971cc49b302b7%3A0xaafc8e10d65941a1!2sPondok%20pesantren%20Al%20-Kautsar%20pasirkembang!5e0!3m2!1sid!2ssg!4v1758030314591!5m2!1sid!2ssg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-dark text-light text-center">
+    <p>Terima kasih atas doa dan restunya</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
